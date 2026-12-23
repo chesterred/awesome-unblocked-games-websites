@@ -43,6 +43,7 @@ Look at the **Best Feature** and **Disguise Level** to find the perfect site for
 | **SPEW 45** | `http://spew45.github.io/` | GitHub Pages | **OLD-SCHOOL RELIABILITY:** An older, basic site that often avoids new filter updates. | **Low** (Classic Archive) |
 | **FAF Games** | *Implied `github.io` host* | GitHub Pages | **VARIOUS:** Known for having a wide, random selection of popular titles. | **Medium** (General Archive) |
 | **Only Games** | *Implied `github.io` host* | GitHub Pages | **EASY NAME:** Simple name, simple site, focused only on letting you play. | **Low** (Simple Archive) |
+| **monkey3three** | `https://monkey3three.com` | Custom Domain (Cloudflare) | **BIG LIBRARY:** 460+ unblocked HTML5/browser games, no login required. Mirrors: `https://mathnotes.us.to`, `https://learnmaths.chickenkiller.com`, `https://monk.root.sx` | **Medium** (General Game Hub) |
 
 ---
 
